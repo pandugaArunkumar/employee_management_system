@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Employee Management System
 
 ## Project Overview
@@ -94,3 +95,6 @@ This system demonstrates a full-stack Java application with REST APIs, MongoDB p
 - Cloud deployment
 - Docker and Kubernetes support
 - Advanced analytics dashboards
+=======
+# employee_management_system
+>>>>>>> b97404694428a726ddf48cb0d987536cd5922640
