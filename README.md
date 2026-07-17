@@ -1,100 +1,153 @@
-<<<<<<< HEAD
 # Employee Management System
 
-## Project Overview
-This project is a production-style Employee Management System built with Spring Boot, MongoDB, Thymeleaf, Bootstrap, and REST APIs. It is designed for interview preparation and demonstrates core full-stack capabilities such as CRUD operations, validation, exception handling, reporting, pagination, and MongoDB administration.
+A full-stack Employee Management System developed using **Spring Boot**, **MongoDB**, **Thymeleaf**, and **Bootstrap**. This project demonstrates employee and department management along with MongoDB reporting and administration features.
 
-## Tech Stack
-- Java 17+
-- Spring Boot 3.x
-- Spring Data MongoDB
-- Maven
-- Thymeleaf + Bootstrap 5 + JavaScript
-- MongoDB + Compass
+---
 
 ## Features
-- Admin login
-- Dashboard with summary cards
-- Employee CRUD operations
-- Department CRUD operations
-- Search employees
-- Reports and aggregation-based insights
-- MongoDB administration demo page
 
-## Installation Steps
-1. Install Java 17 or newer.
-2. Install MongoDB Community Edition.
-3. Start MongoDB locally using `mongod`.
-4. Run `mvn spring-boot:run` from the project root.
-5. Open `http://localhost:8080`.
+- Dashboard with employee statistics
+- Employee Management (CRUD)
+- Department Management (CRUD)
+- Reports using MongoDB Aggregation
+- MongoDB Administration Demo
+- Responsive Admin Dashboard
+- Spring Boot MVC Architecture
+- MongoDB Integration
 
-## MongoDB Installation
-- Download MongoDB Community Edition from the official website.
-- Start the service locally.
-- Verify using `mongosh`.
+---
 
-## Spring Boot Setup
-- Use Maven to build and run the app.
-- Configure `application.properties` for the MongoDB connection string.
+## Tech Stack
 
-## API Documentation
-- `POST /api/admin/login`
-- `GET /api/employees`
-- `POST /api/employees`
-- `PUT /api/employees/{id}`
-- `DELETE /api/employees/{id}`
-- `GET /api/departments`
-- `POST /api/departments`
-- `PUT /api/departments/{id}`
-- `DELETE /api/departments/{id}`
+### Backend
+- Java 17
+- Spring Boot 3
+- Spring Data MongoDB
+- Maven
 
-## Folder Structure
-- controller
-- service
-- serviceImpl
-- repository
-- model
-- dto
-- config
-- exception
-- utility
-- resources/templates
+### Frontend
+- Thymeleaf
+- HTML5
+- CSS3
+- Bootstrap 5
+- Font Awesome
 
-## MongoDB Commands
-```bash
-# Create a database
-use employee_management
+### Database
+- MongoDB
 
-# Create a collection
- db.createCollection("employees")
+---
 
-# Create index
- db.employees.createIndex({ email: 1 }, { unique: true })
- db.employees.createIndex({ department: 1 })
- db.employees.createIndex({ employeeId: 1 }, { unique: true })
+## Project Structure
 
-# Backup
- mongodump --db employee_management --out ./backup
-
-# Restore
- mongorestore --db employee_management ./backup/employee_management
+```
+src
+├── main
+│   ├── java
+│   │   ├── controller
+│   │   ├── service
+│   │   ├── repository
+│   │   ├── model
+│   │   ├── config
+│   │   ├── dto
+│   │   ├── utility
+│   │   └── exception
+│   └── resources
+│       ├── templates
+│       ├── static
+│       └── application.properties
 ```
 
-## Interview Questions
-- What is the difference between SQL and NoSQL?
-- Why is MongoDB suitable for flexible schemas?
-- How does Spring Data MongoDB simplify repository access?
-- What are the advantages of aggregation pipelines?
+---
 
-## Project Explanation
-This system demonstrates a full-stack Java application with REST APIs, MongoDB persistence, validation, pagination, responsive UI, and report generation.
+## Modules
+
+- Dashboard
+- Employees
+- Departments
+- Reports
+- MongoDB Administration
+
+---
+
+## How to Run
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/your-username/employee-management-system.git
+```
+
+### Navigate to Project
+
+```bash
+cd employee-management-system
+```
+
+### Build Project
+
+```bash
+mvn clean install
+```
+
+### Run
+
+```bash
+mvn spring-boot:run
+```
+
+Open:
+
+```
+http://localhost:8080
+```
+
+---
+
+## Screenshots
+
+### Dashboard
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5018023e-de66-40ec-a874-2b86f1eacbeb" />
+
+
+### Employees
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5e43e57d-165a-41a5-a929-54670dc230b6" />
+
+
+### Departments
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/393c4814-b019-425d-8866-27ee10502877" />
+
+
+### Reports
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4bdb8b0d-853d-4554-9a81-af2f2a537dc0" />
+
+
+### MongoDB Administration
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/04ac0407-3868-4b75-bb49-fd6b726bf8c7" />
+
+---
 
 ## Future Enhancements
-- JWT-based authentication
-- Role-based access control
-- Cloud deployment
-- Docker and Kubernetes support
-- Advanced analytics dashboards
-=======
-# employee_management_system
->>>>>>> b97404694428a726ddf48cb0d987536cd5922640
+
+- Search Employees
+- Pagination
+- Sorting
+- Authentication
+- Role-Based Access
+- Backup & Restore
+- MongoDB Indexing
+- Docker Deployment
+
+---
+
+## Author
+
+**Arunkumar Panduga**
+
+B.Tech – Computer Science & Engineering
+
+Java | Spring Boot | MongoDB | SQL | HTML | CSS
